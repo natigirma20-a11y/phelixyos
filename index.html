@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/logo.png" />
+    <link rel="apple-touch-icon" href="/assets/logo/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phelixyos — DJ / Producer | Addis Ababa</title>
+    <meta name="description" content="DJ Phelixyos — Pioneer of Ethio-House music from Addis Ababa. Bookings, music, events, and gallery." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Phelixyos — DJ / Producer" />
+    <meta property="og:description" content="Pioneer of Ethio-House music from Addis Ababa, Ethiopia." />
+    <meta property="og:image" content="/assets/logo/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Phelixyos — DJ / Producer" />
+    <meta name="twitter:description" content="Pioneer of Ethio-House music from Addis Ababa." />
+    <meta name="twitter:image" content="/assets/logo/og.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Syne:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,700&family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet" />
+    <script>
+      // SPA redirect for GitHub Pages
+      (function(l) {
+        if (l.search[1] === '/' ) {
+          var decoded = l.search.slice(1).split('&').map(function(s) {
+            return s.replace(/~and~/g, '&')
+          }).join('?');
+          window.history.replaceState(null, null, '/' + decoded + l.hash);
+        }
+      })(window.location)
+    </script>
+  </head>
+  <body style="background:#0a192f;margin:0;">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

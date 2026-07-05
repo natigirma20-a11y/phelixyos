@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.local
+.claude/
+Usershp.claudeskillsui-ux-pro-max-skill/
+ui-ux-pro-max-skill/
+ui-ux-pro-max/
+phelixyos-cinematic/
+phlix-landing/
+standalone project/
+standalone-portfolio/
+*.mp4
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.zip
+screenshot*
+dj-page-screenshot*
+.DS_Store
+Thumbs.db
+*.log
